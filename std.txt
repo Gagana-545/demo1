@@ -1,0 +1,10 @@
+ Volume in drive C is Windows-SSD
+ Volume Serial Number is 7E77-B0BF
+
+ Directory of C:\Users\Gagana D C\Desktop\1ce23cs054
+
+04-03-2026  21:36    <DIR>          .
+04-03-2026  21:34    <DIR>          ..
+04-03-2026  21:36                 0 std.txt
+               1 File(s)              0 bytes
+               2 Dir(s)  288,660,066,304 bytes free
